@@ -1,0 +1,44 @@
+== Peripherals ==
+
+== Processor ==
+
+[[CPU]] <br>
+[[FPU]] (COP1) <br>
+[[VFPU]] (COP2) <br>
+[[ME]] <br>
+[[KIRK]]
+
+== Memory ==
+
+[[Memory map]] <br>
+[[Hardware registers]]
+
+== Video ==
+
+[[VRAM]] <br>
+[[GE]] <br>
+[[Textures]]
+
+== Flash memory ==
+
+[[Flash memory]] <br>
+[[Flash0]] <br>
+[[Flash1]] <br>
+
+== File formats ==
+
+[[PRX]] <br>
+[[PSP]] <br>
+[[PBP]] <br>
+[[PSF]] <br>
+[[PSAR]] <br>
+[[Gamesave]] <br>
+[[PMF]] <br>
+[[PGF]]
+
+== Firmware ==
+
+[[BootROM]] <br>
+[[IPL]] <br>
+[[Firmware boot]] <br>
+[[Modules list]]
