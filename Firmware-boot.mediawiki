@@ -4,7 +4,16 @@ There are two ways of booting the firmware: running the IPL, or using reboot.bin
 
 = Loadcore =
 
-Loadcore starts all the main PSP modules, including init.prx.
+Loadcore starts all the main PSP modules, including init.prx. In detail, these modules are:
+ * Exception Manager, 
+ * Interruption Manager, 
+ * Thread Manager, 
+ * Direct Memory Access Controller Manager, 
+ * System Timer, 
+ * I/O File Manager,
+ * memlmd_0X, 
+ * Module Manager, 
+ * Init
 
 = Init =
 
