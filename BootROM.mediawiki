@@ -15,7 +15,7 @@ The BootROM loader inits the NAND hardware and reads the IPL nand-block-table (a
 <br>
 
 If the SysCON has set 0xBE240004 has the 0x10 bit set, the memory stick is used instead of the NAND for IPL.
-<br>    
+<br>
                                 
 The entire raw IPL is stored on the nand encrypted.
 <br>
