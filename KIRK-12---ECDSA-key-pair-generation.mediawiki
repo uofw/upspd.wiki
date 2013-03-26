@@ -1,0 +1,23 @@
+= Generate new private/public key set =
+Elliptic Curve Math formula : <math>y^2 = x^3 +ax +b mod p</math> with NP points on the curve<br>
+<br>
+p = FFFFFFFFFFFFFFFF00000001FFFFFFFFFFFFFFFF<br>
+N= FFFFFFFFFFFFFFFEFFFFB5AE3C523E63944F2127<br>
+a= -3<br>
+b=	A68BEDC33418029C1D3CE33B9A321FCCBB9E0F0B<br>
+<br>
+'''Base Point:'''<br>
+Gx= 128EC4256487FD8FDF64E2437BC0A1F6D5AFDE2C<br>
+Gy= 5958557EB1DB001260425524DBC379D5AC5F4ADF<br>
+<br>
+
+'''Invocation:'''<br>
+u8 keypair[0x3c]<br>
+sceUtilsBufferCopyWithRange(keypair,0x3c,0,0,0xC);<br>
+<br>
+This returns the following into the keypair buffer (each value is 0x14 bytes long):<br>
+0x00 - randomly generated private key<br>
+0x14 - Public Key point x value<br>
+0x28 - Public Key point y value<br>
+<br>
+Basically function 0xC generates a random number < N and multiplies it to the base point G to get the new public key.<br>
