@@ -1,0 +1,23 @@
+= Service Overview =
+
+KIRK functions are called with the same 5 arguments (outbuf, outbuf_size, inbuf, inbuf_size, service_number). Depending on the service number used, the expectations of the inbuf or outbuf vary and are detailed below.
+
+= Services =
+[[ KIRK 1 - Decryption and Authentication]] <br>
+[[ KIRK 2 ]] <br>
+[[ KIRK 3 ]] <br>
+[[ KIRK 4 - AES Encryption (with stored key)]] <br>
+[[ KIRK 5 - AES Encryption (with PSP unique key)]] <br>
+[[ KIRK 6 - AES Encryption (with provided key)]] <br>
+[[ KIRK 7 - AES Decryption(with stored key)]] <br>
+[[ KIRK 8 - AES Decryption(with PSP unique key)]] <br>
+[[ KIRK 9 - AES Decryption (with provided key)]] <br>
+[[ KIRK 10 - KIRK 1 Authentication only]] <br>
+[[ KIRK 11 - SHA1]] <br>
+[[ KIRK 12 - ECDSA Key Pair Generation]] <br>
+[[ KIRK 13 - ECDSA Point Multiplication]] <br>
+[[ KIRK 14 - Random Number Generation]] <br>
+[[ KIRK 15 - Initialize Randomization]] <br>
+[[ KIRK 16 - ECDSA Create Signature]] <br>
+[[ KIRK 17 - ECDSA Verify Signature]] <br>
+[[ KIRK 18 - ID Storage Verify Certificate]] <br>
