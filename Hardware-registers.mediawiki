@@ -1,0 +1,409 @@
+This is only a list of hardware addresses, and the bits they store. It should redirect to other pages for more informations.
+
+= 0xBC000000 - 0xBC100000 =
+
+{{HwRegStart}}
+| 0xBC000000 || 4 || RW || Memory Protection 0x08000000 -> 0x081FFFFFF
+{{HwRegEnd}}
+{{BitlistStart}}
+| 31 || 0x081C0000 -> 0x081FFFFFF Kernel Write Enable
+|-
+| 30 || 0x081C0000 -> 0x081FFFFFF Kernel Read Enable
+|-
+| 29 || 0x081C0000 -> 0x081FFFFFF User Write Enable
+|-
+| 28 || 0x081C0000 -> 0x081FFFFFF User Read Enable
+|-
+| 27 || 0x08180000 -> 0x081BFFFFF Kernel Write Enable
+|-
+| 26 || 0x08180000 -> 0x081BFFFFF Kernel Read Enable
+|-
+| 25 || 0x08180000 -> 0x081BFFFFF User Write Enable
+|-
+| 24 || 0x08180000 -> 0x081BFFFFF User Read Enable
+|-
+| 23 || 0x08140000 -> 0x0817FFFFF Kernel Write Enable
+|-
+| 22 || 0x08140000 -> 0x0817FFFFF Kernel Read Enable
+|-
+| 21 || 0x08140000 -> 0x0817FFFFF User Write Enable
+|-
+| 20 || 0x08140000 -> 0x0817FFFFF User Read Enable
+|-
+| 19 || 0x08100000 -> 0x0813FFFFF Kernel Write Enable
+|-
+| 18 || 0x08100000 -> 0x0813FFFFF Kernel Read Enable
+|-
+| 17 || 0x08100000 -> 0x0813FFFFF User Write Enable
+|-
+| 16 || 0x08100000 -> 0x0813FFFFF User Read Enable
+|-
+| 15 || 0x080C0000 -> 0x080FFFFFF Kernel Write Enable
+|-
+| 14 || 0x080C0000 -> 0x080FFFFFF Kernel Read Enable
+|-
+| 13 || 0x080C0000 -> 0x080FFFFFF User Write Enable
+|-
+| 12 || 0x080C0000 -> 0x080FFFFFF User Read Enable
+|-
+| 11 || 0x08080000 -> 0x080BFFFFF Kernel Write Enable
+|-
+| 10 || 0x08080000 -> 0x080BFFFFF Kernel Read Enable
+|-
+| 9 || 0x08080000 -> 0x080BFFFFF User Write Enable
+|-
+| 8 || 0x08080000 -> 0x080BFFFFF User Read Enable
+|-
+| 7 || 0x08040000 -> 0x0807FFFFF Kernel Write Enable
+|-
+| 6 || 0x08040000 -> 0x0807FFFFF Kernel Read Enable
+|-
+| 5 || 0x08040000 -> 0x0807FFFFF User Write Enable
+|-
+| 4 || 0x08040000 -> 0x0807FFFFF User Read Enable
+|-
+| 3 || 0x08000000 -> 0x08003FFFF Kernel Write Enable
+|-
+| 2 || 0x08000000 -> 0x08003FFFF Kernel Read Enable
+|-
+| 1 || 0x08000000 -> 0x08003FFFF User Write Enable
+|-
+| 0 || 0x08000000 -> 0x08003FFFF User Read Enable
+{{BitlistEnd}}
+
+{{HwRegStart}}
+| 0xBC000004 || 4 || RW || Memory Protection 0x08200000 -> 0x083FFFFFF
+{{HwRegEnd}}
+{{BitlistStart}}
+| 31 || 0x083C0000 -> 0x083FFFFFF Kernel Write Enable
+|-
+| 30 || 0x083C0000 -> 0x083FFFFFF Kernel Read Enable
+|-
+| 29 || 0x083C0000 -> 0x083FFFFFF User Write Enable
+|-
+| 28 || 0x083C0000 -> 0x083FFFFFF User Read Enable
+|-
+| 27 || 0x083C0000 -> 0x083BFFFFF Kernel Write Enable
+|-
+| 26 || 0x083C0000 -> 0x083BFFFFF Kernel Read Enable
+|-
+| 25 || 0x08380000 -> 0x083BFFFFF User Write Enable
+|-
+| 24 || 0x08380000 -> 0x083BFFFFF User Read Enable
+|-
+| 23 || 0x08340000 -> 0x0837FFFFF Kernel Write Enable
+|-
+| 22 || 0x08340000 -> 0x0837FFFFF Kernel Read Enable
+|-
+| 21 || 0x08340000 -> 0x0837FFFFF User Write Enable
+|-
+| 20 || 0x08340000 -> 0x0837FFFFF User Read Enable
+|-
+| 19 || 0x08300000 -> 0x0833FFFFF Kernel Write Enable
+|-
+| 18 || 0x08300000 -> 0x0833FFFFF Kernel Read Enable
+|-
+| 17 || 0x08300000 -> 0x0833FFFFF User Write Enable
+|-
+| 16 || 0x08300000 -> 0x0833FFFFF User Read Enable
+|-
+| 15 || 0x082C0000 -> 0x082FFFFFF Kernel Write Enable
+|-
+| 14 || 0x082C0000 -> 0x082FFFFFF Kernel Read Enable
+|-
+| 13 || 0x082C0000 -> 0x082FFFFFF User Write Enable
+|-
+| 12 || 0x082C0000 -> 0x082FFFFFF User Read Enable
+|-
+| 11 || 0x08280000 -> 0x082BFFFFF Kernel Write Enable
+|-
+| 10 || 0x08280000 -> 0x082BFFFFF Kernel Read Enable
+|-
+| 9 || 0x08280000 -> 0x082BFFFFF User Write Enable
+|-
+| 8 || 0x08280000 -> 0x082BFFFFF User Read Enable
+|-
+| 7 || 0x08240000 -> 0x0827FFFFF Kernel Write Enable
+|-
+| 6 || 0x08240000 -> 0x0827FFFFF Kernel Read Enable
+|-
+| 5 || 0x08240000 -> 0x0827FFFFF User Write Enable
+|-
+| 4 || 0x08240000 -> 0x0827FFFFF User Read Enable
+|-
+| 3 || 0x08200000 -> 0x08203FFFF Kernel Write Enable
+|-
+| 2 || 0x08200000 -> 0x08203FFFF Kernel Read Enable
+|-
+| 1 || 0x08200000 -> 0x08203FFFF User Write Enable
+|-
+| 0 || 0x08200000 -> 0x08203FFFF User Read Enable
+{{BitlistEnd}}
+
+{{HwRegStart}}
+| 0xBC000008 || 4 || RW || Memory Protection 0x08400000 -> 0x085FFFFFF
+{{HwRegEnd}}
+{{BitlistStart}}
+| 31 || 0x085c0000 -> 0x085FFFFFF Kernel Write Enable
+|-
+| 30 || 0x085c0000 -> 0x085FFFFFF Kernel Read Enable
+|-
+| 29 || 0x085c0000 -> 0x085FFFFFF User Write Enable
+|-
+| 28 || 0x085c0000 -> 0x085FFFFFF User Read Enable
+|-
+| 27 || 0x08580000 -> 0x085BFFFFF Kernel Write Enable
+|-
+| 26 || 0x08580000 -> 0x085BFFFFF Kernel Read Enable
+|-
+| 25 || 0x08580000 -> 0x085BFFFFF User Write Enable
+|-
+| 24 || 0x08580000 -> 0x085BFFFFF User Read Enable
+|-
+| 23 || 0x08540000 -> 0x0857FFFFF Kernel Write Enable
+|-
+| 22 || 0x08540000 -> 0x0857FFFFF Kernel Read Enable
+|-
+| 21 || 0x08540000 -> 0x0857FFFFF User Write Enable
+|-
+| 20 || 0x08540000 -> 0x0857FFFFF User Read Enable
+|-
+| 19 || 0x08500000 -> 0x0853FFFFF Kernel Write Enable
+|-
+| 18 || 0x08500000 -> 0x0853FFFFF Kernel Read Enable
+|-
+| 17 || 0x08500000 -> 0x0853FFFFF User Write Enable
+|-
+| 16 || 0x08500000 -> 0x0853FFFFF User Read Enable
+|-
+| 15 || 0x084c0000 -> 0x084FFFFFF Kernel Write Enable
+|-
+| 14 || 0x084c0000 -> 0x084FFFFFF Kernel Read Enable
+|-
+| 13 || 0x084c0000 -> 0x084FFFFFF User Write Enable
+|-
+| 12 || 0x084c0000 -> 0x084FFFFFF User Read Enable
+|-
+| 11 || 0x08480000 -> 0x084BFFFFF Kernel Write Enable
+|-
+| 10 || 0x08480000 -> 0x084BFFFFF Kernel Read Enable
+|-
+| 9 || 0x08480000 -> 0x084BFFFFF User Write Enable
+|-
+| 8 || 0x08480000 -> 0x084BFFFFF User Read Enable
+|-
+| 7 || 0x08440000 -> 0x0847FFFFF Kernel Write Enable
+|-
+| 6 || 0x08440000 -> 0x0847FFFFF Kernel Read Enable
+|-
+| 5 || 0x08440000 -> 0x0847FFFFF User Write Enable
+|-
+| 4 || 0x08440000 -> 0x0847FFFFF User Read Enable
+|-
+| 3 || 0x08400000 -> 0x08403FFFF Kernel Write Enable
+|-
+| 2 || 0x08400000 -> 0x08403FFFF Kernel Read Enable
+|-
+| 1 || 0x08400000 -> 0x08403FFFF User Write Enable
+|-
+| 0 || 0x08400000 -> 0x08403FFFF User Read Enable
+{{BitlistEnd}}
+
+{{HwRegStart}}
+| 0xBC00000C || 4 || RW || Memory Protection 0x08600000 -> 0x087FFFFFF
+{{HwRegEnd}}
+{{BitlistStart}}
+| 31 || 0x087c0000 -> 0x087FFFFFF Kernel Write Enable
+|-
+| 30 || 0x087c0000 -> 0x087FFFFFF Kernel Read Enable
+|-
+| 29 || 0x087c0000 -> 0x087FFFFFF User Write Enable
+|-
+| 28 || 0x087c0000 -> 0x087FFFFFF User Read Enable
+|-
+| 27 || 0x08780000 -> 0x087BFFFFF Kernel Write Enable
+|-
+| 26 || 0x08780000 -> 0x087BFFFFF Kernel Read Enable
+|-
+| 25 || 0x08780000 -> 0x087BFFFFF User Write Enable
+|-
+| 24 || 0x08780000 -> 0x087BFFFFF User Read Enable
+|-
+| 23 || 0x08740000 -> 0x0877FFFFF Kernel Write Enable
+|-
+| 22 || 0x08740000 -> 0x0877FFFFF Kernel Read Enable
+|-
+| 21 || 0x08740000 -> 0x0877FFFFF User Write Enable
+|-
+| 20 || 0x08740000 -> 0x0877FFFFF User Read Enable
+|-
+| 19 || 0x08700000 -> 0x0873FFFFF Kernel Write Enable
+|-
+| 18 || 0x08700000 -> 0x0873FFFFF Kernel Read Enable
+|-
+| 17 || 0x08700000 -> 0x0873FFFFF User Write Enable
+|-
+| 16 || 0x08700000 -> 0x0873FFFFF User Read Enable
+|-
+| 15 || 0x086c0000 -> 0x086FFFFFF Kernel Write Enable
+|-
+| 14 || 0x086c0000 -> 0x086FFFFFF Kernel Read Enable
+|-
+| 13 || 0x086c0000 -> 0x086FFFFFF User Write Enable
+|-
+| 12 || 0x086c0000 -> 0x086FFFFFF User Read Enable
+|-
+| 11 || 0x08680000 -> 0x086BFFFFF Kernel Write Enable
+|-
+| 10 || 0x08680000 -> 0x086BFFFFF Kernel Read Enable
+|-
+| 9 || 0x08680000 -> 0x086BFFFFF User Write Enable
+|-
+| 8 || 0x08680000 -> 0x086BFFFFF User Read Enable
+|-
+| 7 || 0x08640000 -> 0x0867FFFFF Kernel Write Enable
+|-
+| 6 || 0x08640000 -> 0x0867FFFFF Kernel Read Enable
+|-
+| 5 || 0x08640000 -> 0x0867FFFFF User Write Enable
+|-
+| 4 || 0x08640000 -> 0x0867FFFFF User Read Enable
+|-
+| 3 || 0x08600000 -> 0x08603FFFF Kernel Write Enable
+|-
+| 2 || 0x08600000 -> 0x08603FFFF Kernel Read Enable
+|-
+| 1 || 0x08600000 -> 0x08603FFFF User Write Enable
+|-
+| 0 || 0x08600000 -> 0x08603FFFF User Read Enable
+{{BitlistEnd}}
+
+{{HwRegStart}}
+| 0xBC000030 || 4 || RW || ?
+{{HwRegEnd}}
+{{BitlistStart}}
+| 8-9 || 1: Thread profile mode; 3: Make profiler accessable in usermode at 0x5C400000 (used in threadman)
+{{BitlistEnd}}
+
+{{HwRegStart}}
+| 0xBC000044 || 4 || RW || ?
+{{HwRegEnd}}
+{{BitlistStart}}
+| 9 || ? (used in threadman)
+{{BitlistEnd}}
+
+= 0xBC100000 - 0xBC200000 =
+
+= 0xBC200000 - 0xBC300000 =
+
+= 0xBC300000 - 0xBC400000 =
+
+= 0xBC400000 - 0xBC500000 =
+
+= 0xBC500000 - 0xBC600000 =
+
+= 0xBC600000 - 0xBC700000 =
+
+= 0xBC800000 - 0xBC900000 =
+
+= 0xBC900000 - 0xBCA00000 =
+
+= 0xBCA00000 - 0xBCB00000 =
+
+= 0xBCC00000 - 0xBCD00000 =
+
+= 0xBD000000 - 0xBD100000 =
+
+= 0xBD100000 - 0xBD200000 =
+
+= 0xBD200000 - 0xBD300000 =
+
+= 0xBD300000 - 0xBD400000 =
+
+= 0xBD400000 - 0xBD500000 =
+
+= 0xBD500000 - 0xBD600000 =
+
+= 0xBD600000 - 0xBD700000 =
+
+= 0xBD700000 - 0xBD800000 =
+
+= 0xBD800000 - 0xBD900000 =
+
+= 0xBDE00000 - 0xBDF00000 =
+
+= 0xBDF00000 - 0xBE000000 =
+
+= 0xBE000000 - 0xBE100000 =
+
+= 0xBE100000 - 0xBE140000 =
+
+= 0xBE140000 - 0xBE200000: LCDC =
+
+{{HwRegStart}}
+| 0xBE140000 || 4 || RW || First LCDC controller enable
+{{HwRegEnd}}
+{{BitlistStart}}
+| 0-1 || 3: enable first LCDC controller (tachyon version < 0x800000; otherwise it's set to 0)
+{{BitlistEnd}}
+
+{{HwRegStart}}
+| 0xBE140004 || 4 || RW || Synchronization difference: (xsync / zoom) - ysync
+|-
+| 0xBE140008 || 4 || RW || Unknown (fourth argument of sceLcdcCheckMode and sceLcdcSetMode)
+|-
+| 0xBE140010 || 4 || RW || X back porch
+|-
+| 0xBE140014 || 4 || RW || X sync width
+|-
+| 0xBE140018 || 4 || RW || X front porch
+|-
+| 0xBE14001C || 4 || RW || X resolution
+|-
+| 0xBE140020 || 4 || RW || Y back porch
+|-
+| 0xBE140024 || 4 || RW || Y sync width
+|-
+| 0xBE140028 || 4 || RW || Y front porch
+|-
+| 0xBE14002C || 4 || RW || Y resolution
+|-
+| 0xBE140030 || 4 || R || HPC (?), returned by sceLcdcReadHPC()
+|-
+| 0xBE140034 || 4 || R || VPC (?), returned by sceLcdcReadVPC()
+|-
+| 0xBE140040 || 4 || RW || Y shift (between hardware & software resolution)
+|-
+| 0xBE140044 || 4 || RW || X shift (between hardware & software resolution)
+|-
+| 0xBE140048 || 4 || RW || Scaled X resolution
+|-
+| 0xBE14004C || 4 || RW || Scaled Y resolution (same as the physical Y resolution)
+|-
+| 0xBE140050 || 4 || RW || Unknown, set to 1, maybe used by sceLcdcReadUnderflow (to be verified)
+|-
+| 0xBE140070 || 4 || W || Set to 1 when running sceLcdcResume() or sceLcdcInit() on tachyon version >= 0x5000000
+{{HwRegEnd}}
+
+The exact same registers are at 0xBE1401.., these ones being used for tachyon version >= 0x8000000 (PSP Go?). <br>
+These registers are only set on tachyo version >= 0x8000000:
+
+{{HwRegStart}}
+| 0xBE140180 || 4 || RW || Always set to 1 when 0xBE140184 - 0xBE140198 are used
+|-
+| 0xBE140184 || 4 || RW || Scaled X resolution (read instead of the (real) X resolution above when enabled)
+|-
+| 0xBE140188 || 4 || RW || Y resolution (read instead of the (real) Y resolution above when enabled)
+|-
+| 0xBE14018C || 4 || RW || Unknown (0x580 - 0x678)
+|-
+| 0xBE140190 || 4 || RW || Unknown (0x4C4 - 0x71C)
+|-
+| 0xBE140194 || 4 || RW || Unknown (0xAFC - 0xCEC)
+|-
+| 0xBE140198 || 4 || RW || Unknown (0x910 - 0xE38)
+|-
+| 0xBE140200 || 4 || W || Set to 1 on initialization
+{{HwRegEnd}}
+
+= To be completed =
