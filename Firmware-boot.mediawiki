@@ -1,6 +1,6 @@
 = Overview =
 
-There's two ways of booting the firmware: running the IPL, or using reboot.bin (TODO: describe more). The sysmem.prx and then the loadcore.prx modules are started by reboot.bin (/the IPL?).
+There are two ways of booting the firmware: running the IPL, or using reboot.bin (TODO: describe more). The sysmem.prx and then the loadcore.prx modules are started by reboot.bin (/the IPL?).
 
 = Loadcore =
 
