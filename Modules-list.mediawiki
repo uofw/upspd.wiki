@@ -1,0 +1,289 @@
+{| class="wikitable"
+|-
+! Filename
+! Exported modules
+! Info
+|-
+| amctrl.prx || sceAmctrl_driver || 
+|-
+| ata.prx || sceAta_driver || PATA drivers (?)
+|-
+| audiocodec_260.prx || sceAudiocodec || Compatibility library for <= 2.60?
+|-
+| audio.prx || sceAudio_driver sceAudio || Audio hardware manager/mixer
+|-
+| avcodec.prx || sceAvcodec_driver sceVideocodec sceAudiocodec sceMpegbase sceMpegbase_driver sceJpeg || Decoding system for ME
+|-
+| cert_loader.prx || sceCertLoader_driver sceCertLoader || Certificate loader
+|-
+| chkreg.prx || sceChkreg_driver || 
+|-
+| chnnlsv.prx || sceChnnlsv sceChnnlsv_driver || 
+|-
+| clockgen.prx || sceClockgen_driver || 
+|-
+| codec_01g.prx || sceCodec_driver || 
+|-
+| codec_02g.prx || sceCodec_driver || 
+|-
+| codec_03g.prx || sceCodec_driver || 
+|-
+| codec_04g.prx || sceCodec_driver || 
+|-
+| codec_07g.prx || sceCodec_driver || 
+|-
+| codec_09g.prx || sceCodec_driver || 
+|-
+| codec_11g.prx || sceCodec_driver || 
+|-
+| codepage.prx || sceCodepage_driver || 
+|-
+| ctrl.prx || sceCtrl sceCtrl_driver || Controller (joystick) management
+|-
+| display_01g.prx || sceDisplay sceDisplay_driver || Display driver
+|-
+| display_02g.prx || sceDisplay sceDisplay_driver sceHibari_driver sceDve_driver || Display driver
+|-
+| display_03g.prx || sceDisplay sceDisplay_driver sceSamantha_driver sceDve_driver || Display driver
+|-
+| display_04g.prx || sceDisplay sceDisplay_driver sceSamantha_driver sceDve_driver || Display driver
+|-
+| display_07g.prx || sceDisplay sceDisplay_driver sceTmdlcd_driver sceDve_driver || Display driver
+|-
+| display_09g.prx || sceDisplay sceDisplay_driver sceSamantha_driver sceDve_driver || Display driver
+|-
+| display_11g.prx || sceDisplay sceDisplay_driver || Display driver
+|-
+| dmacman.prx || DmacManForKernel || 
+|-
+| exceptionman.prx || ExceptionManagerForKernel || Exception manager
+|-
+| fatms.prx || || FAT driver
+|-
+| g729.prx || sceG729_driver sceG729 || 
+|-
+| ge.prx || sceGe_driver sceGe_user || GE (3D display) driver
+|-
+| hpremote_*g.prx || sceHprm sceHprm_driver || 
+|-
+| http_storage.prx || sceHttpStorage_driver sceHttpStorage sceHttpStorage_bridge || 
+|-
+| idstorage.prx || sceIdStorage_driver || IDStorage driver
+|-
+| ifhandle.prx || sceNetIfhandle sceNetIfhandle_lib sceNetIfhandle_driver || 
+|-
+| impose_*g.prx || sceImpose sceImpose_driver sceAudioRouting sceAudioRouting_driver || 
+|-
+| init.prx || || System initialization
+|-
+| interruptman.prx || InterruptManagerForKernel InterruptManager || Interrupt manager
+|-
+| iofilemgr_dnas.prx || || 
+|-
+| iofilemgr.prx || StdioForUser StdioForKernel IoFileMgrForUser IoFileMgrForKernel || IO file manager
+|-
+| irda.prx || || 
+|-
+| isofs.prx || || ISO filesystem
+|-
+| led.prx || sceLed_driver || 
+|-
+| lfatfs.prx || sceLFatFs_driver || 
+|-
+| lflash_fatfmt.prx || LflashFatfmt || 
+|-
+| libaac.prx || sceAac || AAC parser
+|-
+| libasfparser.prx || sceAsfParser || 
+|-
+| libatrac3plus.prx || sceAtrac3plus || Atrac3plus parser
+|-
+| libaudiocodec2.prx || sceAudiocodec2 || 
+|-
+| libdnas_core.prx || sceDNASCore_lib || 
+|-
+| libdnas.prx || sceDNAS_lib || 
+|-
+| libgameupdate.prx || sceGameUpdate || Game updating library (for the PSN)
+|-
+| libhttp.prx || sceHttp || 
+|-
+| libmp3.prx || sceMp3 || MP3 parser
+|-
+| libmp4.prx || sceMp4 || MP4 parser
+|-
+| libparse_http.prx || sceParseHttp || 
+|-
+| libparse_uri.prx || sceParseUri || 
+|-
+| libssl.prx || sceSsl sceSsl_lib || 
+|-
+| libupdown.prx || sceLibUpdateDL || 
+|-
+| loadcore.prx || LoadCoreForKernel || Module loader
+|-
+| loadexec_*g.prx || LoadExecForKernel LoadExecForUser || Executable loader
+|-
+| lowio.prx || sceSysreg_driver sceGpio_driver scePwm_driver sceI2c_driver sceDmac sceDmacplus_driver sceLcdc_driver sceNand_driver sceDdr_driver || Low I/O drivers (Sysreg, Gpio, Pwm, I2c, Dmac, LCDc, NAND, DDR)
+|-
+| mcctrl.prx || sceMcctrl || 
+|-
+| mediaman.prx || sceUmd sceUmdUser || 
+|-
+| mediasync.prx || || 
+|-
+| memab.prx || sceMemab_driver || 
+|-
+| memlmd_*g.prx || memlmd semaphore || 
+|-
+| mesg_led_*g.prx || sceMesgLed_driver sceResmap_driver sceDbman_driver sceNwman_driver sceResmgr_driver sceResmgr sceMesgd_driver sceWmd_driver sceDbsvr_driver sceMesgIns_driver scePauth_driver scePauth || 
+|-
+| me_wrapper.prx || sceMeWrapper_driver sceMeVideo_driver sceMeAudio_driver sceMeMemory_driver sceMeCore_driver sceMePower_driver || 
+|-
+| mgr.prx || sceMgMemoryStick_driver sceMgr_driver || 
+|-
+| mgvideo.prx || sceMgVideo_driver || 
+|-
+| mlnbridge_msapp.prx || sceMlnBridge_msapp_driver sceMlnBridge_msapp || 
+|-
+| mlnbridge.prx || sceMlnBridge_driver sceMlnBridge || 
+|-
+| modulemgr.prx || ModuleMgrForUser ModuleMgrForKernel InitForKernel || 
+|-
+| mp4msv.prx || mp4msv || 
+|-
+| mpegbase_260.prx || sceMpegbase sceMpegbase_driver || 
+|-
+| mpeg.prx || sceMpeg || 
+|-
+| mpeg_vsh.prx || sceMpeg || 
+|-
+| msaudio.prx || sceMSAudio_driver || 
+|-
+| msstor.prx || sceMSstor_driver sceMScm_driver || 
+|-
+| np9660.prx || sceUmd sceUmdUser sceUmdMan_driver sceUmd9660_driver sceNp9660_driver || 
+|-
+| np_auth.prx || sceNpAuth || 
+|-
+| np_campaign.prx || sceNpCamp || 
+|-
+| np_commerce2.prx || sceNpCommerce2 || 
+|-
+| np_commerce2_regcam.prx || sceNpCommerce2RegCam || 
+|-
+| np_commerce2_store.prx || sceNpCommerce2Store || 
+|-
+| np_core.prx || sceNpCore || 
+|-
+| npdrm.prx || scePspNpDrm_driver scePspNpDrm_user || 
+|-
+| np_inst.prx || sceNpInstall_driver sceNpInstall_user || 
+|-
+| np_matching2.prx || sceNpMatching2 || 
+|-
+| np.prx || sceNp || 
+|-
+| np_service.prx || sceNpService || 
+|-
+| openpsid.prx || sceOpenPSID sceOpenPSID_driver sceDdrdb_driver scePcact_driver sceMlnpsnl_driver sceDdrdb || 
+|-
+| pops_*g.prx || || 
+|-
+| popsman.prx || scePopsMan sceMeAudio sceAudio sceAudio_driver sceWlanDrv_driver sceNp9660_driver || 
+|-
+| power_*g.prx || scePower scePower_driver || Power drivers
+|-
+| psheet.prx || scePsheet scePsheet_driver || 
+|-
+| pspnet_adhoc_auth.prx || sceNetAdhocAuth_lib sceNetAdhocAuth_driver || 
+|-
+| pspnet_adhocctl.prx || sceNetAdhocctl sceNetAdhocctl_lib || 
+|-
+| pspnet_adhoc_discover.prx || sceNetAdhocDiscover || 
+|-
+| pspnet_adhoc_download.prx || sceNetAdhocDownload || 
+|-
+| pspnet_adhoc_matching.prx || sceNetAdhocMatching || 
+|-
+| pspnet_adhoc.prx || sceNetAdhoc sceNetAdhoc_lib || 
+|-
+| pspnet_adhoc_transfer_int.prx || sceNetAdhocTransInt || 
+|-
+| pspnet_apctl.prx || sceNetApctl sceNetApctl_lib sceNetApctl_internal_user sceNetApctl_lib2 || 
+|-
+| pspnet_inet.prx || sceNetInet sceNetInet_lib || 
+|-
+| pspnet.prx || sceNet sceNet_lib || 
+|-
+| pspnet_resolver.prx || sceNetResolver || 
+|-
+| pspnet_upnp.prx || sceNetStun sceNetUpnp || 
+|-
+| pspnet_wispr.prx || sceNetWispr || 
+|-
+| registry.prx || sceReg sceReg_driver || 
+|-
+| rtc.prx || sceRtc sceRtc_driver || 
+|-
+| sc_sascore.prx || sceSasCore_driver sceSasCore sceP3da_driver sceP3da || 
+|-
+| semawm.prx || sceSemawm || 
+|-
+| sircs.prx || sceSircs sceSircs_driver || 
+|-
+| syscon.prx || sceSyscon_driver || 
+|-
+| sysmem.prx || SysMemForKernel SysMemUserForUser SysclibForKernel sceSysEventForKernel sceSuspendForKernel sceSuspendForUser UtilsForUser UtilsForKernel KDebugForKernel || System memory manager (utility library & memory management)
+|-
+| systimer.prx || SysTimerForKernel || System timers driver
+|-
+| threadman.prx || ThreadManForUser ThreadManForKernel || Threads/semaphores/mutexes/.. management
+|-
+| umd9660.prx || sceUmd9660_driver || 
+|-
+| umdcache.prx || sceUmdCache_driver sceUmdCacheUser || 
+|-
+| umdman.prx || sceUmdMan_driver || 
+|-
+| usb1seg.prx || sceUsb1Seg sceUsb1Seg_driver || 
+|-
+| usbacc.prx || sceUsbAcc_internal sceUsbAcc sceUsbAcc_driver || 
+|-
+| usbcam.prx || sceUsbCam sceUsbCam_driver || 
+|-
+| usbdmb.prx || sceUsbDmb sceUsbDmb_driver || 
+|-
+| usbgps.prx || sceUsbGps sceUsbGps_driver || 
+|-
+| usbmic.prx || sceUsbMic sceUsbMic_driver || 
+|-
+| usb.prx || sceUsb sceUsb_driver sceUsbBus_driver sceUsbSer || USB driver
+|-
+| usbpspcm.prx || || 
+|-
+| usbstorboot.prx || || 
+|-
+| usbstormgr.prx || sceUsbstormln_driver sceUsbstormln || 
+|-
+| usbstorms.prx || sceUSB_Stor_Ms_driver || 
+|-
+| usbstor.prx || sceUsbstor sceUsbstor_driver sceUsbstor_internal || 
+|-
+| usersystemlib.prx || Kernel_Library sceGe_lazy || 
+|-
+| utility.prx || sceUtility_driver sceUtility sceUtility_private sceUtility_netparam_internal || 
+|-
+| vaudio.prx || sceVaudio_driver sceVaudio || 
+|-
+| videocodec_260.prx || sceVideocodec sceVideocodec_driver || Compatibility library for <= 2.60?
+|-
+| vshbridge_msapp.prx || sceVshBridge_msapp_driver sceVshBridge_msapp || 
+|-
+| vshbridge.prx || sceVshBridge_driver sceVshBridge || 
+|-
+| wlanfirm_*.prx || || WLAN firmware loading
+|-
+| wlan.prx || sceWlanDrv sceWlanDrv_lib sceWlanDrv_driver || WLAN driver
+|-
+|}
