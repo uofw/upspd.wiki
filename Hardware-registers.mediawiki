@@ -2,10 +2,21 @@ This is only a list of hardware addresses, and the bits they store. It should re
 
 = 0xBC000000 - 0xBC100000 =
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBC000000 || 4 || RW || Memory Protection 0x08000000 -> 0x081FFFFFF
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 31 || 0x081C0000 -> 0x081FFFFFF Kernel Write Enable
 |-
 | 30 || 0x081C0000 -> 0x081FFFFFF Kernel Read Enable
@@ -69,12 +80,24 @@ This is only a list of hardware addresses, and the bits they store. It should re
 | 1 || 0x08000000 -> 0x08003FFFF User Write Enable
 |-
 | 0 || 0x08000000 -> 0x08003FFFF User Read Enable
-{{BitlistEnd}}
+|-
+|}
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBC000004 || 4 || RW || Memory Protection 0x08200000 -> 0x083FFFFFF
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 31 || 0x083C0000 -> 0x083FFFFFF Kernel Write Enable
 |-
 | 30 || 0x083C0000 -> 0x083FFFFFF Kernel Read Enable
@@ -138,12 +161,24 @@ This is only a list of hardware addresses, and the bits they store. It should re
 | 1 || 0x08200000 -> 0x08203FFFF User Write Enable
 |-
 | 0 || 0x08200000 -> 0x08203FFFF User Read Enable
-{{BitlistEnd}}
+|-
+|}
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBC000008 || 4 || RW || Memory Protection 0x08400000 -> 0x085FFFFFF
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 31 || 0x085c0000 -> 0x085FFFFFF Kernel Write Enable
 |-
 | 30 || 0x085c0000 -> 0x085FFFFFF Kernel Read Enable
@@ -207,12 +242,24 @@ This is only a list of hardware addresses, and the bits they store. It should re
 | 1 || 0x08400000 -> 0x08403FFFF User Write Enable
 |-
 | 0 || 0x08400000 -> 0x08403FFFF User Read Enable
-{{BitlistEnd}}
+|-
+|}
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBC00000C || 4 || RW || Memory Protection 0x08600000 -> 0x087FFFFFF
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 31 || 0x087c0000 -> 0x087FFFFFF Kernel Write Enable
 |-
 | 30 || 0x087c0000 -> 0x087FFFFFF Kernel Read Enable
@@ -276,21 +323,46 @@ This is only a list of hardware addresses, and the bits they store. It should re
 | 1 || 0x08600000 -> 0x08603FFFF User Write Enable
 |-
 | 0 || 0x08600000 -> 0x08603FFFF User Read Enable
-{{BitlistEnd}}
+|-
+|}
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBC000030 || 4 || RW || ?
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 8-9 || 1: Thread profile mode; 3: Make profiler accessable in usermode at 0x5C400000 (used in threadman)
-{{BitlistEnd}}
+|-
+|}
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBC000044 || 4 || RW || ?
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 9 || ? (used in threadman)
-{{BitlistEnd}}
+|-
+|}
 
 = 0xBC100000 - 0xBC200000 =
 
@@ -340,14 +412,32 @@ This is only a list of hardware addresses, and the bits they store. It should re
 
 = 0xBE140000 - 0xBE200000: LCDC =
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBE140000 || 4 || RW || First LCDC controller enable
-{{HwRegEnd}}
-{{BitlistStart}}
+|-
+|}
+{| class="wikitable"
+|-
+! Bit(s)
+! Usage
+|-
 | 0-1 || 3: enable first LCDC controller (tachyon version < 0x800000; otherwise it's set to 0)
-{{BitlistEnd}}
+|-
+|}
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBE140004 || 4 || RW || Synchronization difference: (xsync / zoom) - ysync
 |-
 | 0xBE140008 || 4 || RW || Unknown (fourth argument of sceLcdcCheckMode and sceLcdcSetMode)
@@ -383,12 +473,19 @@ This is only a list of hardware addresses, and the bits they store. It should re
 | 0xBE140050 || 4 || RW || Unknown, set to 1, maybe used by sceLcdcReadUnderflow (to be verified)
 |-
 | 0xBE140070 || 4 || W || Set to 1 when running sceLcdcResume() or sceLcdcInit() on tachyon version >= 0x5000000
-{{HwRegEnd}}
+|-
+|}
 
 The exact same registers are at 0xBE1401.., these ones being used for tachyon version >= 0x8000000 (PSP Go?). <br>
 These registers are only set on tachyo version >= 0x8000000:
 
-{{HwRegStart}}
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
 | 0xBE140180 || 4 || RW || Always set to 1 when 0xBE140184 - 0xBE140198 are used
 |-
 | 0xBE140184 || 4 || RW || Scaled X resolution (read instead of the (real) X resolution above when enabled)
@@ -404,6 +501,7 @@ These registers are only set on tachyo version >= 0x8000000:
 | 0xBE140198 || 4 || RW || Unknown (0x910 - 0xE38)
 |-
 | 0xBE140200 || 4 || W || Set to 1 on initialization
-{{HwRegEnd}}
+|-
+|}
 
 = To be completed =
