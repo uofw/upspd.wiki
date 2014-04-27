@@ -28,6 +28,7 @@
 = File formats =
 
 [[PRX]] <br>
+[[SPRX]] <br>
 [[PSP]] <br>
 [[PBP]] <br>
 [[PSF]] <br>
