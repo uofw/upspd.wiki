@@ -1,6 +1,6 @@
 // WORK IN PROGRESS
 
-**Playstation Relocatable Executuable (PRX)**:
+**Playstation Relocatable Executable (PRX)**:
 
 **System File Object (SFO)**: 
 
