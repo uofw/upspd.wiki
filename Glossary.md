@@ -1,6 +1,6 @@
 // WORK IN PROGRESS
 
-**Dynamic Network Authentication System (DNAS): A proprietary authentication system created by Sony Computer Entertainment Inc. DNAS retrieved information about a user's hardware and software for authentication, copy protection, account blocking, system, rules, or game management and other purposes. (source: Wikipedia)
+**Dynamic Network Authentication System (DNAS)**: A proprietary authentication system created by Sony Computer Entertainment Inc. DNAS retrieved information about a user's hardware and software for authentication, copy protection, account blocking, system, rules, or game management and other purposes. (source: Wikipedia)
 
 **Playstation Relocatable Executable (PRX)**:
 
