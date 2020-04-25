@@ -1,6 +1,6 @@
 = Overview =
 
-KIRK is the security chip within the main PSP CPU. It supports 4 main function cryptographic primatives: AES Encryption and Decryption, Elliptic Curve Digital Signature Algorithm (ECDSA), SHA1 Hashing, and Cryptographically Security Pseudo Random Number Generation (CSPRNG).
+KIRK is the security chip within the main PSP CPU. It supports 4 main function cryptographic primitives: AES Encryption and Decryption, Elliptic Curve Digital Signature Algorithm (ECDSA), SHA1 Hashing, and Cryptographically Security Pseudo Random Number Generation (CSPRNG).
 
 = Details =
 
