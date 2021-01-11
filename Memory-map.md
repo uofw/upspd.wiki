@@ -2,10 +2,10 @@
 
 Start | End | Size | Description |
 -----------|------------|----------------------------------|------------|
-0×00010000 | 0×00004000 | 16 KiB | Allegrex Scratchpad
-0×04000000 | 0×00200000 | 2 MiB | Ge VRAM
-0×08000000 | 0×00800000 | 8 MiB | Allegrex Kernel memory
-0×08800000 | 0×01800000 | 24 MiB | Allegrex User memory
+0×00010000 | 0×00013FFF | 0×00004000 (16 KiB) | Allegrex Scratchpad
+0×04000000 | 0×041FFFFF | 0×00200000 (2 MiB) | Ge VRAM
+0×08000000 | 0×087FFFFF | 0×00800000 (8 MiB) | Allegrex Kernel memory
+0×08800000 | 0×097FFFFF | 0×01800000 (24 MiB) | Allegrex User memory
 
 
 # RAM Partitions - PSP 1K and PSP N1K
