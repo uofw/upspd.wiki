@@ -387,11 +387,15 @@ This is only a list of hardware addresses, and the bits they store. It should re
 ! Read/write
 ! Description
 |-
+| 0xBC800100 || 4 || RW || Framebuffer address (bits[28:0])
+|-
 | 0xBC800104 || 4 || RW || Framebuffer pixelformat (0 = RGBA8888, 1 = RGB565, 2 = RGBA5551, 3 = RGBA4444)
 |-
 | 0xBC800108 || 4 || RW || Framebuffer width
 |-
 | 0xBC80010C || 4 || RW || Framebuffer stride
+|-
+| 0xBC800110 || 4 || RW || Framebuffer scanout configuration: Bit[0] = Enable framebuffer scanout to LCD controller, Bits[31:29] = ??
 |-
 |}
 
