@@ -376,7 +376,24 @@ This is only a list of hardware addresses, and the bits they store. It should re
 
 = 0xBC600000 - 0xBC700000 =
 
-= 0xBC800000 - 0xBC900000 =
+= 0xBC800000 - 0xBC900000: DMACPlus =
+
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
+| 0xBC800150 || 4 || RW || First row of the CSC matrix
+|-
+| 0xBC800154 || 4 || RW || Second row of the CSC matrix
+|-
+| 0xBC800158 || 4 || RW || Third row of the CSC matrix
+|-
+| 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc)
+|-
+|}
 
 = 0xBC900000 - 0xBCA00000 =
 
