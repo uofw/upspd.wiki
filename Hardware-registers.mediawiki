@@ -391,13 +391,13 @@ This is only a list of hardware addresses, and the bits they store. It should re
 |-
 | 0xBC800008 || 4 || RW || Clear "operation success" interrupts
 |-
-| 0xBC80000C || 4 || RW || Pending "operation success" interrupts
+| 0xBC80000C || 4 || RW || Pending "operation error" interrupts
 |-
-| 0xBC800010 || 4 || RW || Clear "operation success" interrupts
+| 0xBC800010 || 4 || RW || Clear "operation error" interrupts
 |-
 | 0xBC800014 || 4 || RW || Enable "operation success" interrupts
 |-
-| 0xBC800018 || 4 || RW || Enable "operation success" interrupts
+| 0xBC800018 || 4 || RW || Enable "operation error" interrupts
 |-
 |}
 
@@ -482,6 +482,21 @@ This is only a list of hardware addresses, and the bits they store. It should re
 | 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc). Bits[7:0] and Bit[8].
 |-
 | 0xBC800160 || 4 || RW || Start CSC? 0xD is written here.
+|-
+|}
+
+Note: It seems the CSC source buffer address can only be inside one of the following ranges (otherwise AVC "operation error" interrupt is triggered):
+{| class="wikitable"
+|-
+! Start
+! End
+! Notes
+|-
+| 0x00000000 || 0x00400000 ||
+|-
+| 0x04000000 || 0x04200000 || VRAM? always read as 0s
+|-
+| 0x08300000 || 0x0C000000 ||
 |-
 |}
 
