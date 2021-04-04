@@ -378,6 +378,25 @@ This is only a list of hardware addresses, and the bits they store. It should re
 
 = 0xBC800000 - 0xBC900000: DMACPlus =
 
+== Framebuffer scanout registers (DmacplusLcdc) ==
+
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
+| 0xBC800104 || 4 || RW || Framebuffer pixelformat (0 = RGBA8888, 1 = RGB565, 2 = RGBA5551, 3 = RGBA4444)
+|-
+| 0xBC800108 || 4 || RW || Framebuffer width
+|-
+| 0xBC80010C || 4 || RW || Framebuffer stride
+|-
+|}
+
+== CSC registers ==
+
 {| class="wikitable"
 |-
 ! Address
