@@ -385,13 +385,13 @@ This is only a list of hardware addresses, and the bits they store. It should re
 ! Read/write
 ! Description
 |-
-| 0xBC800150 || 4 || RW || First row of the CSC matrix
+| 0xBC800150 || 4 || RW || First row (3 values) of the 3x3 CSC matrix. Each value is 10b long, 2.8 fixed-point format, starting at bit i * 16 of the register.
 |-
-| 0xBC800154 || 4 || RW || Second row of the CSC matrix
+| 0xBC800154 || 4 || RW || Second row (3 values) of the 3x3 CSC matrix. Each value is 10b long, 2.8 fixed-point format, starting at bit i * 16 of the register.
 |-
-| 0xBC800158 || 4 || RW || Third row of the CSC matrix
+| 0xBC800158 || 4 || RW || Third row (3 values) of the 3x3 CSC matrix. Each value is 10b long, 2.8 fixed-point format, starting at bit i * 16 of the register.
 |-
-| 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc)
+| 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc). Bits[7:0] and Bit[8].
 |-
 |}
 
