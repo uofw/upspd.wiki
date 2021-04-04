@@ -395,6 +395,10 @@ This is only a list of hardware addresses, and the bits they store. It should re
 |-
 | 0xBC800010 || 4 || RW || Clear "operation success" interrupts
 |-
+| 0xBC800014 || 4 || RW || Enable "operation success" interrupts
+|-
+| 0xBC800018 || 4 || RW || Enable "operation success" interrupts
+|-
 |}
 
 === Interrupt bits ===
