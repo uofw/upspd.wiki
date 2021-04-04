@@ -485,6 +485,7 @@ This is only a list of hardware addresses, and the bits they store. It should re
 |-
 |}
 
+=== CSC source buffer valid ranges ===
 Note: It seems the CSC source buffer address can only be inside one of the following ranges in the following table (otherwise AVC "operation error" interrupt is triggered). The destination buffer doesn't have such limitations.
 {| class="wikitable"
 |-
