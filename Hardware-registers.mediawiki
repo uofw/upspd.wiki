@@ -378,6 +378,43 @@ This is only a list of hardware addresses, and the bits they store. It should re
 
 = 0xBC800000 - 0xBC900000: DMACPlus =
 
+== DMACPlus general registers ==
+
+{| class="wikitable"
+|-
+! Address
+! Size
+! Read/write
+! Description
+|-
+| 0xBC800004 || 4 || RW || Pending "operation success" interrupts
+|-
+| 0xBC800008 || 4 || RW || Clear "operation success" interrupts
+|-
+| 0xBC80000C || 4 || RW || Pending "operation success" interrupts
+|-
+| 0xBC800010 || 4 || RW || Clear "operation success" interrupts
+|-
+|}
+
+=== Interrupt bits ===
+{| class="wikitable"
+|-
+! Bit
+! Interrupt
+|-
+| 0 || DmacplusLcdc
+|-
+| 1 || AVC
+|-
+| 2 || Sc2Me
+|-
+| 3 || Me2Sc
+|-
+| 4 || Sc128
+|-
+|}
+
 == Framebuffer scanout registers (DmacplusLcdc) ==
 
 {| class="wikitable"
