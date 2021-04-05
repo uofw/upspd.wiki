@@ -479,7 +479,7 @@ This is only a list of hardware addresses, and the bits they store. It should re
 |-
 | 0xBC800158 || 4 || RW || Third row (3 values) of the 3x3 CSC matrix. Each value is 10 bits long, Q3.7 fixed-point format, starting at bit i * 16 of the register.
 |-
-| 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc). Bits[7:0] and Bit[8].
+| 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc). Bits[7:0] = footroom, Bit[8] = unk.
 |-
 | 0xBC800160 || 4 || RW || Start CSC? 0xD is written here.
 |-
