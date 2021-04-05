@@ -473,11 +473,11 @@ This is only a list of hardware addresses, and the bits they store. It should re
 |-
 | 0xBC80014C || 4 || RW || CSC parameters: Bit[0] = has RGB2 buffer, Bits[7:1] = pixelformat, Bits[31:8] = buffer stride
 |-
-| 0xBC800150 || 4 || RW || First row (3 values) of the 3x3 CSC matrix. Each value is 10b long, 2.8 fixed-point format, starting at bit i * 16 of the register.
+| 0xBC800150 || 4 || RW || First row (3 values) of the 3x3 CSC matrix. Each value is 10 bits long, Q3.7 fixed-point format, starting at bit i * 16 of the register.
 |-
-| 0xBC800154 || 4 || RW || Second row (3 values) of the 3x3 CSC matrix. Each value is 10b long, 2.8 fixed-point format, starting at bit i * 16 of the register.
+| 0xBC800154 || 4 || RW || Second row (3 values) of the 3x3 CSC matrix. Each value is 10 bits long, Q3.7 fixed-point format, starting at bit i * 16 of the register.
 |-
-| 0xBC800158 || 4 || RW || Third row (3 values) of the 3x3 CSC matrix. Each value is 10b long, 2.8 fixed-point format, starting at bit i * 16 of the register.
+| 0xBC800158 || 4 || RW || Third row (3 values) of the 3x3 CSC matrix. Each value is 10 bits long, Q3.7 fixed-point format, starting at bit i * 16 of the register.
 |-
 | 0xBC80015C || 4 || RW || Other parameters of CSC matrix (post matrix multiplication addition coefficients, etc). Bits[7:0] and Bit[8].
 |-
